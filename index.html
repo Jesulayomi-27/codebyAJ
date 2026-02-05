@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+    />
+    <title>CodebyAJ</title>
+  </head>
+  <body>
+    <header class="header">
+      <div class="logo">
+        <h2>code<span id="by">byAJ</span></h2>
+      </div>
+      <i class="fa-solid fa-bars fa-2x" id="bars"></i>
+      <nav class="nav">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+    <section class="hero" id="home">
+      <p>
+        Hello, I'm <br />
+        <span>codebyAJ</span>
+      </p>
+      <h1></h1>
+      <h2>Frontend Developer and UI Engineer</h2>
+      <p>
+        I craft engaging digital experiences with clean code and modern design
+        principles. Specialized in React, JavaScript, and responsive web
+        applications.
+      </p>
+      <button onClick="document.getElementById('projects').scrollIntoView();">
+        View My Work</button
+      ><button
+        id="getInTouch"
+        onClick="document.getElementById('contact').scrollIntoView();"
+      >
+        Get In Touch</button
+      ><br />
+
+      <a href="#about" id="scrollDown"> Scroll </a><br />
+      <a href="#about" style="top: 0">
+        <span
+          class="wow animate__animated animate__flash animate__slow 2s animate__infinite infinite"
+        >
+          ↓
+        </span>
+      </a>
+    </section>
+    <section class="container" id="about">
+      <div class="head">
+        <h1>About Me</h1>
+        <p>Get to know me better</p>
+      </div>
+      <div class="container1">
+        <div class="box"><img src="img/laptop.avif" alt="" /></div>
+        <div class="box">
+          <h2>
+            Frontend Developer focused on creating impactful user experiences
+          </h2>
+          <p>
+            With a passion for clean code and modern UI design, I transform
+            ideas into seamless, responsive web applications. My expertise lies
+            in building interactive interfaces that prioritize user experience
+            while maintaining optimal performance.
+          </p>
+          <ul>
+            <li>
+              Personal Info<br />
+              <span>
+                Based in Lagos State, Nigeria. Available for freelance and
+                full-time opportunities.
+              </span>
+            </li>
+            <li>
+              Experience<br />
+              <span>
+                4+ years creating modern web applications for startups and
+                established companies
+              </span>
+            </li>
+            <li>
+              Education<br />
+              <span>
+                Bachelor's in Mathematics. Continuous learner through industry
+                certifications.
+              </span>
+            </li>
+          </ul>
+          <button
+            onClick="document.getElementById('contact').scrollIntoView();"
+          >
+            Contact Me
+          </button>
+        </div>
+      </div>
+    </section>
+    <section class="container" id="skills" style="background-color: #f8f9fc">
+      <div class="head">
+        <h1>My Skills</h1>
+        <p>What I bring to the table</p>
+      </div>
+      <div class="container1">
+        <div class="box">
+          <h3>Technical Proficiency</h3>
+          <div class="skill"></div>
+        </div>
+        <div class="box">
+          <h3>Additional Skills</h3>
+
+          <div class="additional"></div>
+        </div>
+      </div>
+      <div class="cloud">
+        <h3>Technologies & Tools</h3>
+        <div class="cloudBox"></div>
+      </div>
+    </section>
+    <section class="container" id="projects">
+      <div class="head">
+        <h1>Featured Projects</h1>
+        <p>Showcasing my recent work</p>
+      </div>
+      <div class="container2"></div>
+    </section>
+    <section class="container" id="contact" style="background-color: #f8f9fc">
+      <div class="head">
+        <h1>Get In Touch</h1>
+        <p>Let's build something amazing together</p>
+      </div>
+      <div class="container1">
+        <div class="box">
+          <p>
+            <strong style="color: #000; font-size: 20px"
+              >Contact Information</strong
+            >
+          </p>
+          <p>
+            Have a project in mind or want to discuss potential opportunities?
+            <br />Feel free to reach out—I'm always open to new challenges.
+          </p>
+          <p>
+            <i class="fa-regular fa-envelope"></i
+            ><strong style="color: #000">Email</strong><br /><a
+              href="mailto:lizabeth2712@gmail.com"
+              style="text-decoration: none; color: #71717a"
+              >&nbsp; &nbsp; &nbsp; &nbsp; lizabeth2712@gmail.com</a
+            >
+          </p>
+          <p>
+            <i class="fa-solid fa-phone"></i
+            ><strong style="color: #000">Phone</strong><br /><a
+              href="tel:08165153280"
+              style="text-decoration: none; color: #71717a"
+              >&nbsp; &nbsp; &nbsp; &nbsp; 08165153280</a
+            >
+          </p>
+          <p>
+            <i class="fa-solid fa-location-dot"></i
+            ><strong style="color: #000">Location</strong><br />&nbsp; &nbsp;
+            &nbsp; &nbsp; &nbsp; Lagos, Nigeria
+          </p>
+        </div>
+        <div class="box">
+          <div class="formContainer">
+            <form
+              id="form"
+              action="https://formspree.io/f/xblyjvnq"
+              method="POST"
+            >
+              <h3>Send Me a Message</h3>
+              <label for="fname">Your Name</label>
+              <input
+                type="text"
+                id="fname"
+                name="Full Name"
+                placeholder="Jeo Stone"
+                required
+              />
+
+              <label for="lname">Your Email</label>
+              <input
+                type="text"
+                id="lname"
+                name="Email"
+                placeholder="Jeo@example.com"
+                required
+              />
+
+              <label for="country">Subject</label>
+              <input
+                type="text"
+                id="subject"
+                name="subject"
+                placeholder="Project Inquiry"
+                required
+              />
+
+              <label for="subject">Message</label>
+              <textarea
+                id="message"
+                name="Message"
+                placeholder="Write something.."
+                style="height: 100px"
+                required
+              ></textarea>
+
+              <input type="submit" value="Send Message📩" />
+            </form>
+            <div id="status"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <footer>
+      <div class="box2">
+        <div>
+          <h2>code<span id="by">byAJ</span></h2>
+          <span>Crafting exceptional digital experiences.</span>
+        </div>
+        <div>
+          <a href=""><i class="fa-solid fa-x"></i></a><a href="">L</a><a href="">T</a><a href="">C</a>
+          <button
+            style="
+              background-color: #ffffff00;
+              padding: 0.5rem;
+              border-radius: 1rem;
+              border: 1px solid #f8f9fc;
+            "
+            id="scrollToTopBtn"
+          >
+            ↑
+          </button>
+        </div>
+      </div>
+      <hr />
+      <div class="foot">
+        <p>© 2025 codebyAJ. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="js/wow.min.js"></script>
+    <script src="js/script.js"></script>
+    <script>
+      wow = new WOW({
+        boxClass: "wow", // default
+        animateClass: "animated", // default
+        offset: 0, // default
+        mobile: true, // default
+        live: true, // default
+      });
+      wow.init();
+    </script>
+  </body>
+</html>
